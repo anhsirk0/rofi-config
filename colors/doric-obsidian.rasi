@@ -5,6 +5,6 @@
     foreground:     #e7e7e7; /* fg_main */
     selected:       #505050; /* bg_mode_line */
     selected-fg:    #e7e7e7; /* fg_mode_line */
-    active:         #85c397; /* g_green */
-    urgent:         #dba2a2; /* red */
+    active:         #b9d0aa; /* g_green */
+    urgent:         #eca28f; /* red */
 }
