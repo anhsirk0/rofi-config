@@ -4,7 +4,7 @@
     background-alt: #291f26; /* bg_dim */
     foreground:     #d3cfcf; /* fg_main */
     selected:       #771a4f; /* bg_mode_line */
-    selected-fg:    #ffcfdf; /* fg_mode_line */
+    selected-fg:    #d3cfcf; /* fg_mode_line */
     active:         #60b444; /* g_green */
     urgent:         #ff7359; /* red */
 }
